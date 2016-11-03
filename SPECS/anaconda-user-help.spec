@@ -1,8 +1,9 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/Installation_Guide
-Version: 7.2.2
+Version: 7.3.2
 Release: 1%{?dist}
+Epoch: 1
 BuildArch: noarch
 
 # This is a Red Hat maintained package which is specific to
@@ -33,6 +34,16 @@ cp -r anaconda_help_content/* %{buildroot}%{_datadir}/anaconda/help
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Thu Jun 30 2016 Martin Kolman <mkolman@redhat.com> - 7.3.2-1
+  Document the fadump option for the Kdump Anaconda addon (cspicer)
+  Resolves: rhbz#1260880
+
+* Thu May 12 2016 Martin Kolman <mkolman@redhat.com> - 7.3.1-1
+- Bump epoch to fix upgrades from the Anaconda help content subpackage (mkolman)
+  Resolves: rhbz#1275285
+- Add help content for the Subscription Manager addon spoke (cspicer)
+  Resolves: rhbz#1260071
+
 * Fri Aug 28 2015 Martin Kolman <mkolman@redhat.com> - 7.2.2-1
 - Add InitialSetupHub-common to help generator script (pbokoc)
   Resolves: rhbz#1247779
