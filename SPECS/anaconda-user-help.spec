@@ -1,7 +1,7 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/7/Installation_Guide
-Version: 7.3.2
+Version: 7.5.3
 Release: 1%{?dist}
 Epoch: 1
 BuildArch: noarch
@@ -34,8 +34,12 @@ cp -r anaconda_help_content/* %{buildroot}%{_datadir}/anaconda/help
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Thu Oct 06 2017 Martin Kolman <mkolman@redhat.com> - 7.5.3-1
+- Add RHV branded help content variant (mkolman)
+  Resolves: rhbz#1378010
+
 * Thu Jun 30 2016 Martin Kolman <mkolman@redhat.com> - 7.3.2-1
-  Document the fadump option for the Kdump Anaconda addon (cspicer)
+- Document the fadump option for the Kdump Anaconda addon (cspicer)
   Resolves: rhbz#1260880
 
 * Thu May 12 2016 Martin Kolman <mkolman@redhat.com> - 7.3.1-1
