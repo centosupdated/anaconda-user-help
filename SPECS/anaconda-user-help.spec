@@ -1,7 +1,7 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation
-Version: 8.1.1
+Version: 8.2.3
 Release: 1%{?dist}
 Epoch: 1
 BuildArch: noarch
@@ -28,6 +28,20 @@ cp -r * %{buildroot}%{_datadir}/anaconda/help/
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Fri Feb 21 2020 Martin Kolman <mkolman@redhat.com> - 8.2.3-1
+- final help content fixes for 8.2 GA
+  Related: rhbz#1788855
+
+* Wed Feb 12 2020 Martin Kolman <mkolman@redhat.com> - 8.2.2-1
+- post 8.2 Beta help content fixes
+  Related: rhbz#1788855
+
+* Mon Jan 27 2020 Martin Kolman <mkolman@redhat.com> - 8.2.1-1
+- initial help content update for RHEL 8.2
+- add help content for the "Connect to Red Hat" spoke
+- drop content for the superseded "System Purpose" spoke
+  Resolves: rhbz#1788855
+
 * Mon Jan 28 2019 Martin Kolman <mkolman@redhat.com> - 8.1.1-1
 - initial help content update for RHEL 8.1
   Related: rhbz#1715415
