@@ -1,7 +1,7 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation
-Version: 8.2.3
+Version: 8.3.1
 Release: 1%{?dist}
 Epoch: 1
 BuildArch: noarch
@@ -28,6 +28,10 @@ cp -r * %{buildroot}%{_datadir}/anaconda/help/
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Fri Aug 21 2020 Martin Kolman <mkolman@redhat.com> - 8.3.1-1
+- update help content for RHEL 8.3
+  Resolves: rhbz#1861374
+
 * Fri Feb 21 2020 Martin Kolman <mkolman@redhat.com> - 8.2.3-1
 - final help content fixes for 8.2 GA
   Related: rhbz#1788855
