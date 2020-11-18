@@ -2,7 +2,7 @@ Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation
 Version: 8.3.3
-Release: 1%{?dist}
+Release: 1%{?dist}.centos
 Epoch: 1
 BuildArch: noarch
 
@@ -19,6 +19,8 @@ This package provides content for the Anaconda built-in help system.
 
 %prep
 %setup -q
+
+mv -v rhel centos
 
 %install
 mkdir -p %{buildroot}%{_datadir}/anaconda/help
