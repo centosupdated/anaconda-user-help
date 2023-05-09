@@ -1,7 +1,7 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation
-Version: 9.0.0
+Version: 9.2.1
 Release: 1%{?dist}
 Epoch: 1
 BuildArch: noarch
@@ -28,6 +28,10 @@ cp -r * %{buildroot}%{_datadir}/anaconda/help/
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Tue Jan 24 2023 Martin Kolman <mkolman@redhat.com> - 9.2.1-1
+- update help content for RHEL 9.2
+  Resolves: rhbz#2071652
+
 * Tue Jan 04 2022 Martin Kolman <mkolman@redhat.com> - 9.0.0-1
 - initial help content for RHEL 9.0
   Resolves: rhbz#1995939
