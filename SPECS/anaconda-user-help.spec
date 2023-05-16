@@ -1,8 +1,8 @@
 Summary: Content for the Anaconda built-in help system
 Name: anaconda-user-help
 URL: https://access.redhat.com/documentation
-Version: 8.3.3
-Release: 1%{?dist}.centos
+Version: 8.8.3
+Release: 1%{?dist}
 Epoch: 1
 BuildArch: noarch
 
@@ -20,8 +20,6 @@ This package provides content for the Anaconda built-in help system.
 %prep
 %setup -q
 
-mv -v rhel centos
-
 %install
 mkdir -p %{buildroot}%{_datadir}/anaconda/help
 cp -r * %{buildroot}%{_datadir}/anaconda/help/
@@ -30,6 +28,22 @@ cp -r * %{buildroot}%{_datadir}/anaconda/help/
 %{_datadir}/anaconda/help/*
 
 %changelog
+* Tue Feb 14 2023 Martin Kolman <mkolman@redhat.com> - 8.8.3-1
+- fix anchor files
+  Related: rhbz#1949071
+
+* Thu Feb 02 2023 Martin Kolman <mkolman@redhat.com> - 8.8.2-1
+- fix anchor files
+  Related: rhbz#1949071
+
+* Tue Jan 24 2023 Martin Kolman <mkolman@redhat.com> - 8.8.1-1
+- update help content for RHEL 8.8
+  Resolves: rhbz#1949071
+
+* Fri Aug 19 2022 Martin Kolman <mkolman@redhat.com> - 8.7.1-1
+- update help content for RHEL 8.7
+  Resolves: rhbz#1949071
+
 * Fri Sep 4 2020 Martin Kolman <mkolman@redhat.com> - 8.3.3-1
 - add missing help content for installation progress screen
   Related: rhbz#1861374
